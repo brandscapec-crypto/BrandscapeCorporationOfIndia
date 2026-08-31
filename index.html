@@ -12,14 +12,57 @@
          background: #fff;
          }
          header {
-         background: #111;
-         color: #fff;
-         padding: 10px 0;
-         text-align: center;
-         position: sticky;
-         top: 0;
-         z-index: 100;
-         }
+   background: #111;
+   color: #fff;
+   padding: 10px 30px;
+   position: sticky;
+   top: 0;
+   z-index: 100;
+
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+
+.logo-section {
+   display: flex;
+   align-items: center;
+   gap: 15px;
+}
+
+.logo-section img {
+   width: 65px;
+   height: 65px;
+   object-fit: contain;
+}
+
+.logo-section h1 {
+   font-size: 32px;
+   margin: 0;
+   color: #fff;
+}
+
+nav ul {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   display: flex;
+   align-items: center;
+}
+
+nav ul li {
+   margin: 0 15px;
+}
+
+nav ul li a {
+   color: #fff;
+   text-decoration: none;
+   font-weight: bold;
+}
+
+nav ul li a:hover {
+   text-decoration: underline;
+}
          nav ul {
          list-style: none;
          padding: 0;
@@ -304,16 +347,20 @@
    </head>
    <body>
       <header>
-         <h1 style="font-size: 50px;">BrandScape Corporation of India</h1>
-         <nav>
-            <ul>
-               <li><a href="#services">Services</a></li>
-               <li><a href="#portfolio">Portfolio</a></li>
-               <li><a href="#about">About</a></li>
-               <li><a href="#contact">Contact</a></li>
-            </ul>
-         </nav>
-      </header>
+   <div class="logo-section">
+      <img src="./img/logo.png" alt="BrandScape Corporation of India Logo">
+      <h1>BrandScape Corporation of India</h1>
+   </div>
+
+   <nav>
+      <ul>
+         <li><a href="#services">Services</a></li>
+         <li><a href="#portfolio">Portfolio</a></li>
+         <li><a href="#about">About</a></li>
+         <li><a href="#contact">Contact</a></li>
+      </ul>
+   </nav>
+</header>
       <section class="hero">
          <h2>We Build Brands That Shine</h2>
          <p>Your identity. Your message. Your story told brilliantly with creativity and impact.</p>
